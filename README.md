@@ -1,3 +1,5 @@
+# Booru-Autotagger is EOL, I'm moving to a better structured project: Booru-Autotagger_v2
+
 Warning: this project is AI-coded. I designed the algo, chose which models and strategies to use, manually tested and applied patches myself, the grunt work has been made by mixed models (mostly Gemini and Qwen) under my supervision. I devised all of the optimizations and located most bugs manually as well as devising the solution to fix them. The .md below has been AI-written under my specifications.
 
 # Booru Autotagger v2026.4
